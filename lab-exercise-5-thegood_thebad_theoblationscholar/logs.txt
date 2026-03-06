@@ -1,0 +1,60 @@
+Dratini 25
+Charmander 15
+Pikachu 30
+Magikarp 10
+
+Charmander eat from Magikarp
+Dratini 25
+Charmander 15
+Pikachu 30
+Magikarp 10
+
+Magikarp throw at Dratini
+Dratini 25
+Charmander 15
+Pikachu 30
+Magikarp 10
+
+Charmander eat from Magikarp
+Dratini 25
+Charmander 15
+Pikachu 30
+Magikarp 10
+
+Pikachu throw at Charmander
+Dratini 25
+Pikachu 30
+Magikarp 10
+
+Dratini throw at Magikarp
+Dratini 25
+Pikachu 30
+Magikarp 5
+
+Magikarp throw at Dratini
+Dratini 25
+Pikachu 30
+Magikarp 5
+
+Dratini throw at Pikachu
+Dratini 25
+Pikachu 20
+Magikarp 5
+
+Magikarp throw at Dratini
+Dratini 25
+Pikachu 20
+Magikarp 5
+
+Dratini throw at Pikachu
+Dratini 25
+Pikachu 20
+Magikarp 5
+
+Pikachu throw at Dratini
+Dratini 25
+Pikachu 20
+Magikarp 5
+
+Dratini throw at Magikarp
+Game over! a wins
